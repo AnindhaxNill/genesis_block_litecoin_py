@@ -1,0 +1,18 @@
+(venv) D:\G\GenesisH0>python keys.py
+Private key (keep this safe!): 5c742c408a1ab3eac0cf496337d3b04a8bd211ae8b3c32020e71efc27414d7e5
+Public key (for genesis block): 26d498dadd70a13649570268c76ef0ae92de5ff96eb281d2ab91bb3cb2220e9b9daec298882560a2c150a0fc0449609e22aeb1bb2cdd3120cc0dfeb8b1319b74        
+Unix timestamp of key generation: 1757317069
+
+
+python g.py \
+-a scrypt \
+-z "USFranc 2025 is born!" \
+-p "26d498dadd70a13649570268c76ef0ae92de5ff96eb281d2ab91bb3cb2220e9b9daec298882560a2c150a0fc0449609e22aeb1bb2cdd3120cc0dfeb8b1319b74" \
+-v 5000000000 \
+-b 0x1e0ffff0 \
+-t 1757317069
+
+
+python g.py -a scrypt -z "USFranc 2025 is born!" -p "26d498dadd70a13649570268c76ef0ae92de5ff96eb281d2ab91bb3cb2220e9b9daec298882560a2c150a0fc0449609e22aeb1bb2cdd3120cc0dfeb8b1319b74" -v 5000000000 -b 0x1e0ffff0 -t 1757317069
+
+python g.py -a scrypt -z "USFranc 2025 by anindha!" -p "09dc07344805ed2da8b08ab1c356511ce31f227be7f75893ad4b67fb0b32764b01fd04defb9c2bc505474358795f86209dd434e84b4c40e14d6ab2a69e08ad20" -v 5000000000 -b 0x1e0ffff0 -t 1757386040

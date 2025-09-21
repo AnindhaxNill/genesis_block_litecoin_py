@@ -1,0 +1,19 @@
+(venv) D:\G\GenesisH0>python g.py -a scrypt -z "USFranc 2025 is born!" -p "26d498dadd70a13649570268c76ef0ae92de5ff96eb281d2ab91bb3cb2220e9b9daec298882560a2c150a0fc0449609e22aeb1bb2cdd3120cc0dfeb8b1319b74" -v 5000000000 -b 0x1e0ffff0 -t 1757317069
+algorithm: scrypt
+merkle root: a1ffbf510de03e0a63b54e70fbf222f107636178c5fa41b514b43bc54bd8d9c8
+pszTimestamp: USFranc 2025 is born!
+pubkey: 26d498dadd70a13649570268c76ef0ae92de5ff96eb281d2ab91bb3cb2220e9b9daec298882560a2c150a0fc0449609e22aeb1bb2cdd3120cc0dfeb8b1319b74
+time: 1757317069
+bits: 0x1e0ffff0
+Searching for genesis hash..
+932 hash/ss
+===== GENESIS BLOCK FOUND =====
+nonce: 1577069
+genesis hash: 09cdfeecf3775aa3b828f92a63621d0369ff23dfea128889c0cebcdf668f0d27
+merkle root: a1ffbf510de03e0a63b54e70fbf222f107636178c5fa41b514b43bc54bd8d9c8
+
+---- chainparams.cpp snippet ----
+genesis = CreateGenesisBlock(1757317069, 1577069, 0x1e0ffff0, 1, 50 * COIN);
+consensus.hashGenesisBlock = genesis.GetHash();
+assert(consensus.hashGenesisBlock == uint256S("0x09cdfeecf3775aa3b828f92a63621d0369ff23dfea128889c0cebcdf668f0d27"));
+assert(genesis.hashMerkleRoot == uint256S("0xa1ffbf510de03e0a63b54e70fbf222f107636178c5fa41b514b43bc54bd8d9c8"));
