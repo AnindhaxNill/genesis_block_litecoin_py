@@ -176,7 +176,7 @@ def announce_found_genesis(genesis_hash, nonce, merkle_root, options):
 
     # Extra: Auto chainparams.cpp snippet
     print("\n---- chainparams.cpp snippet ----")
-    print(f'genesis = CreateGenesisBlock({options.time}, {nonce}, {hex(options.bits)}, 1, 50 * COIN);')
+    print(f'genesis = CreateGenesisBlock({options.time}, {nonce}, {hex(options.bits)}, 1, {options.value};')
     print('consensus.hashGenesisBlock = genesis.GetHash();')
     print(f'assert(consensus.hashGenesisBlock == uint256S("0x{genesis_hash.hex()}"));')
     print(f'assert(genesis.hashMerkleRoot == uint256S("0x{merkle_root[::-1].hex()}"));')
